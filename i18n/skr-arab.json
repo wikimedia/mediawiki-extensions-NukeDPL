@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"nukedpl": "DPL پچھ نال وݙی ڳنتری وچ مٹاوو",
+	"nukedpl-desc": "DPL پچھ نال وݙی ڳنتری وچ مٹاوݨ کیتے [[Special:NukeDPL|خاص صفحہ]] شامل کریندا ہے",
+	"nukedpl-candidatelist": "امیدوار لسٹ وکھاوو",
+	"nukedpl-nopages": "DPL پچھ ورت کے مٹاوݨ کیتے کوئی صفحہ کائنی: <code>$1</code>",
+	"nukedpl-nuke": "مٹاوو!",
+	"nukedpl-list": "ہیٹھ {{PLURAL:$1|صفحہ|صفحے}} DPL سوال نال چݨے ڳئے: <code>$2</code> مٹاوݨ کیتے \"{{int:nukedpl-button}}\" بٹن دباوو۔",
+	"nukedpl-defaultreason": "DPL پچھ نال چݨے ڳئے صفحاں دی وݙی ڳنتری وچ ہٹاوݨ: $1",
+	"action-nukedpl": "Dynamic Page List پچھاں نال صفحے مٹاوو",
+	"right-nukedpl": "Dynamic Page List پچھاں نال صفحے مٹاوو"
+}
